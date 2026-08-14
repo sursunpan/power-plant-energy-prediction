@@ -1,0 +1,11 @@
+.venv
+__pycache__
+.pytest_cache
+.ipynb_checkpoints
+.git
+.gitignore
+notebooks
+data
+tests
+*.pyc
+.DS_Store
